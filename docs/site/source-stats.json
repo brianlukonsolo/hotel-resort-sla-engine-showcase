@@ -1,0 +1,40 @@
+{
+  "displayname": "Hotel Resort SLA Engine",
+  "total_code_lines": 12090,
+  "languages": [
+    {
+      "language": "TypeScript",
+      "lines": 8139
+    },
+    {
+      "language": "CSS",
+      "lines": 2202
+    },
+    {
+      "language": "JavaScript",
+      "lines": 974
+    },
+    {
+      "language": "HTML",
+      "lines": 386
+    },
+    {
+      "language": "SQL",
+      "lines": 184
+    },
+    {
+      "language": "YAML",
+      "lines": 165
+    },
+    {
+      "language": "Shell",
+      "lines": 25
+    },
+    {
+      "language": "Dockerfile",
+      "lines": 15
+    }
+  ],
+  "as_of": "2026-12-18",
+  "method_label": "First-party source + tests; scc 4.1.0; excludes blank/comment, vendor, generated, docs and data"
+}
